@@ -1,0 +1,15 @@
+# Keep the original dataset local; confirm redistribution rights before publishing.
+data/*
+!data/README.md
+# Personal academic materials and private archives
+*.pdf
+*.pptx
+*.zip
+# Python / development
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.DS_Store

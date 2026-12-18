@@ -1,0 +1,7 @@
+feature,mean_ap_decrease,std
+Type,0.05358008,0.01671055
+Air temperature [K],0.41042951,0.01445097
+Process temperature [K],0.30317630,0.01135145
+Rotational speed [rpm],0.68086515,0.01850181
+Torque [Nm],0.78068483,0.01417795
+Tool wear [min],0.39039140,0.03082034
